@@ -1,0 +1,28 @@
+{
+  "name": "@suaiva/pi-model-router",
+  "version": "1.0.0",
+  "description": "Declarative modular model router, multi-account rotation, dynamic compute escalation & WAF bypass for Pi & OMP",
+  "keywords": [
+    "pi-package",
+    "model-router",
+    "fallback-chains",
+    "multi-account",
+    "auto-upgrade",
+    "waf-spoofing",
+    "cost-guard"
+  ],
+  "author": "suainam <suainam@users.noreply.github.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/suainam/pi-model-router"
+  },
+  "pi": {
+    "skills": [
+      "./skills/model-router"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
